@@ -4,19 +4,40 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Formatação de Textos</title>
+
 </head>
 <body>
     <h1>Principais formatações</h1>
     <hr>
     <h2>Negrito / Destaque</h2>
-    <!-- apenas forma visual (negrito), sem significado semântico -->
+    <!-- <b> apenas forma visual (negrito), sem significado semântico -->
     <p>Nessa frase temos um <b>termo em negrito</b> usando a tag B (não semântica).</p>
-    <!-- <em>: dá ênfase semântica (mudança de entonação na leitura) -->
+   <!-- <strong>: dá força/importância semântica ao trecho -->
     <p>Nesta frase, tenho um <strong>termo em destaque</strong> usando a tag STRONG (semântica).</p>
     <h2>Itálico / Ênfase</h2>
-    <!-- apenas forma visual (itálico), sem significado semântico -->
+    <!-- <i> apenas forma visual (itálico), sem significado semântico -->
     <p>Nesta frase, temos um <i>termo em itálico</i> usando a tag I (não semântica).</p>
-    <!-- dá ênfase semântica (mudança de entonação na leitura) -->
+    <!-- <em> dá ênfase semântica (mudança de entonação na leitura) -->
     <p>Nesta frase, temos um <em>termo em ênfase</em> usando a tag EM (semântica).</p>
+    <h2>Texto marcado</h2>
+    <!-- <mark>: marca-texto semântico; o atributo style aplica CSS inline para mudar a cor padrão -->
+    <p>Podemos criar também <mark style="background-color: skyblue;">um texto marcado</mark> usando a tag MARK.</p>
+    <h2>Texto grande e pequeno</h2>
+    <!-- <big> é obsoleta no HTML5 (forma); <small> permanece válida para notas e letras miúdas -->
+    <p>Podemos criar um <big>texto grande</big> e um <small>texto pequeno</small> usando as tags BIG e SMALL.</p>
+    <h2>Texto deletado</h2>
+    <!-- <del>: indica texto excluído que deve ser lido, mas desconsiderado -->
+    <p>Podemos criar um <del>um texto como excluído</del> usando a tag DEL, para indicar que ele deve ser lido, mas não considerado.</p>
+    <h2>Texto inserido</h2>
+    <!-- <ins>: indica texto adicionado posteriormente (semântico) -->
+    <p>Podemos marcar <ins>um texto como inserido</ins> para dar ênfase e indicar que ele foi adicionado depois.</p>
+    <!-- <u>: aplica apenas sublinhado visual (não semântico) -->
+    <p>Existe também o <u>texto sublinhado</u> usando a tag U (não semântica).</p>
+    <h2>Texto sobrescrito</h2>
+    <!-- <sup>: texto elevado acima da linha base (ex.: potências) -->
+    <p>Para inserir coisas do tipo x<sup>20</sup>+3</p>
+    <h2>Texto subscrito</h2>
+    <!-- <sub>: texto rebaixado abaixo da linha base (ex.: fórmulas químicas) -->
+    <p>Para inserir coisas do tipo H<sub>2</sub>0</p>
 </body>
 </html>
