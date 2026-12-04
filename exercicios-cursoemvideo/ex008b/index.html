@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Outras formatações</title>
+</head>
+<body>
+    <h1>Outras formatações</h1>
+    <hr>
+    <h2>Código-fonte / Pré-formatação</h2>
+    <!-- <code>: aplica fonte monoespaçada para trechos de código na mesma linha -->
+    <p>O comando <code>document.getElementById('teste')</code> é escrito em linguagem JavaScript.</p>
+
+    <!-- <pre>: preserva espaços, quebras de linha e indentação exatamente como foram digitados -->
+    <h3>Exemplo de um código em python:</h3>
+    <pre>
+        <code>
+num = int(input('Digite um número: '))
+if num % 2 == 0:
+    print(f'O número {num} é PAR!')
+else:
+    print(f'O número {num} é ÍMPAR!')
+print('Fim do programa')
+        </code>
+    </pre>
+
+    <h2>Citações simples</h2>
+    <!-- <q>: citação curta dentro de um parágrafo -->
+    <p>Como diria o pai de um amigo: <q>O computador é um burro muito rápido.</q></p>
+
+    <h2>Citações completas</h2>
+    <!-- <blockquote>: citação em bloco (com recuo); o atributo cite guarda a URL da fonte original -->
+    <p>Segundo Tim Berners-Lee, criador da World Wide Web, em <cite>Weaving the Web</cite>:</p>
+    <blockquote cite="https://www.w3.org/People/Berners-Lee/">
+        A Web não apenas conecta máquinas, ela conecta pessoas. O poder da Web está na sua universalidade: o acesso por qualquer pessoa, independentemente de deficiência, é um aspecto essencial.
+    </blockquote>
+
+    <h2>Abreviações</h2>
+    <!-- <abbr>: exibe o significado completo da sigla ao passar o mouse por cima -->
+    <p>Estou estudando <abbr title="HyperText Markup Language">HTML</abbr> e <abbr title="Cascading Style Sheets">CSS</abbr>. Estou gostando!</p>
+
+    <h2>Texto invertido</h2>
+    <!-- <bdo>: altera a direção do texto (rtl = right-to-left / direita para esquerda) -->
+    <p><bdo dir="rtl">Este é um texto invertido</bdo></p>
+</body>
+</html>
